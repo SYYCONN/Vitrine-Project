@@ -2,7 +2,7 @@
 
 Landing page da **Vitrine**, um projeto de extensão de estudantes do **IFSP – Campus Bragança Paulista**. O projeto cria landing pages **gratuitas** para MEIs, microempresários e comércios da região, para que mais pessoas encontrem esses negócios na internet e entrem em contato pelo WhatsApp.
 
-> 🚧 **Projeto em desenvolvimento.** Todas as seções da página estão prontas, com versão para celular e tablet. Falta a seção de Depoimentos, que depende de depoimentos reais dos primeiros empreendedores atendidos.
+O site está publicado e completo: todas as seções da página estão prontas, com versão para celular e tablet e modo escuro.
 
 ## Tecnologias
 
@@ -145,23 +145,20 @@ O modo escuro redefine essas variáveis em `:root[data-theme="dark"]`, no mesmo 
 
 Não escreva cores fixas (`#fff`, `#56564e`...) no CSS dos componentes: use essas variáveis. É isso que permite criar um modo escuro redefinindo só esse bloco. As exceções são as ilustrações que imitam sites de clientes (os wireframes dos layouts e a tela de exemplo em "O que é uma Landing Page?"), que mantêm cores fixas e claras em qualquer tema. O rodapé usa um azul-marinho próprio, derivado de `--color-qi`, definido em `Footer.css`.
 
-## Roadmap
+## Funcionalidades
 
-- [x] Cabeçalho com navegação e rolagem suave
-- [x] Seção Hero com chamadas para ação e benefícios
-- [x] Seção Sobre
-- [x] Seção Serviços
-- [x] Seção Processo
-- [x] Seção Portfólio, com modal de projetos e modelos de layout
-- [x] Seção FAQ
-- [x] Contato por formulário (modal + Netlify Forms)
-- [x] Rodapé
-- [x] Layout responsivo para celular e tablet
-- [x] Modo escuro (segue o sistema; a escolha no botão fica salva)
-- [x] Deploy
-- [ ] Seção Depoimentos (quando houver depoimentos reais, com autorização dos clientes, e voltar o link ao menu)
-- [x] E-mail de contato no rodapé
-- [ ] WhatsApp e redes sociais no rodapé
+- Cabeçalho com navegação, rolagem suave e menu ☰ em telas até 1100px
+- Seção Hero com chamadas para ação e benefícios
+- Seção Sobre
+- Seção Serviços, com a explicação "O que é uma Landing Page?"
+- Seção Processo, do primeiro contato à página no ar
+- Seção Portfólio, com modal de projetos e modelos de layout
+- Seção FAQ
+- Contato por formulário (modal + Netlify Forms)
+- Rodapé com navegação, e-mail de contato e botão de voltar ao topo
+- Layout responsivo para celular e tablet
+- Modo escuro (segue o sistema; a escolha no botão fica salva)
+- Deploy contínuo no Netlify
 
 ## Licença
 
