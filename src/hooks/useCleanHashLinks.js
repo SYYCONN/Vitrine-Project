@@ -1,11 +1,7 @@
 import { useEffect } from "react";
 
 /*
- * Links internos (href="#secao") sem deixar o "#secao" na URL.
- * Rola até a seção, move o foco para ela (teclado e leitor de tela
- * continuam dali) e não grava nada no histórico.
- * Se a página abrir com um # (link compartilhado), o navegador rola
- * até a seção normalmente e o # é removido da URL em seguida.
+  Links internos (href="#secao") sem deixar o "#secao" na URL.
  */
 function useCleanHashLinks() {
   useEffect(() => {

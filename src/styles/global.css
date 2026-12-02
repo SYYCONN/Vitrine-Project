@@ -9,36 +9,28 @@
   --color-qi: #0c57b1;
   --color-sx: #23231c;
 
-  /*
-   * Cores por função. Os componentes usam estas variáveis, não a paleta
-   * acima nem cores fixas: assim um tema (ex.: modo escuro) só precisa
-   * redefinir este bloco.
-   */
-  --bg: var(--color-p);              /* fundo da página e dos modais */
-  --surface: #fff;                   /* cards, campos, botões claros */
-  --text: var(--color-sx);           /* texto principal */
-  --text-body: #45453d;              /* parágrafos longos (respostas, formulário) */
-  --text-muted: #56564e;             /* texto secundário */
-  --text-faint: #666;                /* legendas e apoio */
+  --bg: var(--color-p);         
+  --surface: #fff;                  
+  --text: var(--color-sx);          
+  --text-body: #45453d;              
+  --text-muted: #56564e;            
+  --text-faint: #666;                
   --text-placeholder: #8a8a80;
-  --text-on-accent: #fff;            /* texto sobre botões e fundos de cor */
-  --border: rgb(117 116 116);        /* linhas neutras (cabeçalho, botão do hero) */
+  --text-on-accent: #fff;            
+  --border: rgb(117 116 116);       
   --border-soft: rgb(117 116 116 / .3);
   --section-line: color-mix(in srgb, var(--color-qi) 22%, var(--surface));
   --accent-soft: color-mix(in srgb, var(--color-s) 18%, var(--surface));
   --backdrop: color-mix(in srgb, var(--color-sx) 62%, transparent);
   --danger-bg: #fdecec;
   --danger-text: #a12626;
-  --accent: var(--color-qi);         /* títulos de destaque, links, ícones e contornos de foco */
+  --accent: var(--color-qi);
 
   color-scheme: light;
 }
 
 /*
- * Modo escuro. O tema é decidido antes da página aparecer, pelo script
- * no <head> do index.html (escolha salva ou preferência do sistema), e
- * trocado pelo botão do cabeçalho (src/components/ThemeToggle.jsx).
- * Botões com fundo --color-qi continuam iguais: o texto branco segue legível.
+  Modo escuro.
  */
 :root[data-theme="dark"] {
   --bg: #0e131b;
@@ -60,7 +52,7 @@
   color-scheme: dark;
 }
 
-/* ===== Divisória entre seções (padrão do site) ===== */
+
 
 main > section + section {
   position: relative;
@@ -124,7 +116,7 @@ header {
   display: block;
 }
 
-/* No desktop o painel não existe: nav e botão viram itens da grade */
+
 .header-menu {
   display: contents;
 }
@@ -175,7 +167,7 @@ header {
   grid-column: 3;
   grid-row: 1;
   justify-self: end;
-  /* espaço para o botão de tema, que divide a mesma célula da grade */
+
   margin-inline-end: 52px;
 }
 
@@ -400,7 +392,7 @@ header {
     white-space: nowrap;
 }
 
-/* ===== Etiqueta de seção (reutilizável) ===== */
+
 
 .section-title {
     display: inline-block;
@@ -417,12 +409,11 @@ header {
     color: var(--color-t);
 }
 
-/* Notebooks menores: aproxima os links para caberem entre o logo e o botão */
+
 @media (max-width: 1300px) {
   .header-actions { gap: 24px; }
 }
 
-/* ===== Telas menores: header com menu ☰ (o menu completo só cabe a partir de ~1100px) ===== */
 
 @media (max-width: 1100px) {
   header {
@@ -533,7 +524,7 @@ header {
   .header-btn button:hover { transform: none; }
 }
 
-/* ===== Celular e tablet: Hero em uma coluna ===== */
+
 
 @media (max-width: 900px) {
 
